@@ -1,0 +1,35 @@
+.btn {
+  border: none;
+  padding: var(--space-2) var(--space-3);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: var(--font-size-md);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #1d5cbf;
+}
+
+.btn:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: var(--font-size-sm);
+  color: white;
+  margin-top: var(--space-2);
+}
+
+.tag-azul { background-color: var(--color-info); }
+.tag-verde { background-color: var(--color-success); }
+.tag-laranja { background-color: var(--color-secondary); }
